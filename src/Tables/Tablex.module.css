@@ -1,0 +1,30 @@
+.table {
+    display: flex;
+    flex-direction: column;
+    background-color: #383838;
+    padding: 16px;
+    border-radius: 16px;
+    font-size: 28px;
+}
+
+.tableLine, .tableLineTop {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin-bottom: 24px;
+    border: 1.5px solid #fff;
+    padding: 7px;
+    border-radius: 16px;
+}
+
+.tableLineTop {
+    margin-bottom: 32px;
+}
+
+.liItem {
+    margin-right: 64px;
+}
+
+.result {
+    border-color: red;
+}
