@@ -1,4 +1,4 @@
-import { use, useEffect, useState } from 'react';
+import {useEffect, useState } from 'react';
 import styles from './program.module.css';
 
 export default function Program({ setBM }) {
@@ -9,7 +9,7 @@ export default function Program({ setBM }) {
         const weight = parseFloat(userWeight);
         const height = parseFloat(userHeight);
         if (!weight || !height) return 0;
-        return (weight/((height/100)**2)).toFixed(2);
+        return (weight / (height**2)).toFixed(2);
     }
 
     const BM = BMI()
